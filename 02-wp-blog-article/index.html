@@ -1,38 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>How to Fix Core Web Vitals on WordPress Without Heavy Plugins</title>
     <meta
       name="description"
-      content="Learn how to improve WordPress Core Web Vitals with lightweight fixes for speed, layout stability, interactivity, caching, images, and scripts—without heavy plugins."
+      content="Learn how to improve WordPress Core Web Vitals with lightweight solutions, manual optimizations, and fewer plugins."
     />
     <link
       rel="canonical"
-      href="https://wpsumit.in/articles/how-to-fix-core-web-vitals-on-wordpress"
+      href="https://wpsumit.in/blog/how-to-fix-core-web-vitals-without-heavy-plugins"
     />
-    <meta
-      property="og:title"
-      content="How to Fix Core Web Vitals on WordPress"
-    />
-    <meta
-      property="og:description"
-      content="Learn lightweight WordPress fixes to improve speed, layout stability, interactivity, caching, images, and scripts—without heavy plugins."
-    />
-    <meta
-      property="og:image"
-      content="https://wpsumit.in/assets/hero-banner.webp"
-    />
-    <meta
-      property="og:url"
-      content="https://wpsumit.in/articles/how-to-fix-core-web-vitals-on-wordpress"
-    />
-    <meta property="og:type" content="article" />
   </head>
   <body>
     <a href="#main-content" class="skip-link screen-reader-text"
-      >Skip to content</a
+      >Skip to Content</a
     >
     <header>
       <p><a href="/">WP Sumit</a></p>
@@ -48,17 +31,159 @@
     <main id="main-content" tabindex="-1">
       <nav aria-label="Breadcrumb">
         <ol>
-          <a href="/">Home</a>
-        </ol>
-        <ol>
-          <a href="/articles/">Articles</a>
-        </ol>
-        <ol>
-          <span aria-current="page"
-            >How to fix core web vitals on WordPress</span
-          >
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li>
+            <span aria-current="page"
+              >How to fix core web vitals on WordPress without heavy
+              plugins</span
+            >
+          </li>
         </ol>
       </nav>
+      <article class="main-blog-article">
+        <header>
+          <h1>How to Fix Core Web Vitals on WordPress Without Heavy Plugins</h1>
+          <p>
+            By <strong>Sumit Vaghela</strong>,
+            <time datetime="2026-12-22">December 22, 2026</time>
+          </p>
+        </header>
+        <section class="hero-section">
+          <h2>Why Core Web Vitals Matter for WordPress</h2>
+          <p>
+            Core Web Vitals measure how <em>quickly</em> a WordPress page loads,
+            how stable it feels while loading, and how fast it responds to a
+            visitor’s actions. These performance signals affect both
+            <strong> search visibility and user experience </strong>, so
+            improving them can help people stay longer on a site and complete
+            tasks with less frustration. A good optimization approach starts
+            with identifying slow resources, unstable layouts, and heavy
+            interactions before making changes.
+          </p>
+          <p>
+            To keep your WordPress site lightweight, you can manually defer
+            non-critical scripts inside your theme's
+            <code>functions.php</code> file instead of installing extra
+            optimization plugins. For example, adding a simple filter hook with
+            the <code>script_loader_tag</code> function tells the browser to
+            load specific JavaScript files only after the main page content is
+            ready. You can paste the following snippet directly into your child
+            theme's <code>functions.php</code> file or inspect the output in
+            <code>style.css</code> and <code>index.php</code>:
+          </p>
+        </section>
+        <section class="hero-img">
+          <h2>WordPress PageSpeed Insights Results</h2>
+          <figure>
+            <picture>
+              <!-- <source srcset="/html-milestones-projects/assets/page-speed-score.jpg" type="image/avif" width="800" height="550" />
+              <source srcset="/html-milestones-projects/assets/page-speed-score.jpg" type="image/webp" width="800" height="550" /> -->
+              <img
+                src="/html-milestones-projects/assets/page-speed-score.jpg"
+                alt="Google PageSpeed Results of WP Blog"
+                fetchpriority="high"
+                width="800"
+                height="550"
+              />
+              <figcaption>
+                PageSpeed Insights results for a lightweight WordPress blog
+              </figcaption>
+            </picture>
+          </figure>
+        </section>
+        <section class="quote-outbound-links">
+          <h2>Expert Quote and Helpful Resources</h2>
+          <figure cite="">
+            <blockquote cite="https.//example.com/blogs/speed-optimization">
+              “A fast WordPress website is not the result of one powerful
+              plugin, but of
+              <mark>disciplined choices across the entire page lifecycle</mark>.
+              By prioritizing essential content, removing unnecessary
+              dependencies, loading scripts only when needed, and reserving
+              layout space for media, developers can create a faster experience
+              that remains stable across devices. The strongest optimization
+              strategies are measured, maintainable, and focused on real user
+              behavior rather than chasing a perfect score. When performance is
+              treated as a continuous development standard, Core Web Vitals
+              become a natural outcome of thoughtful engineering.”
+            </blockquote>
+            <figcaption>
+              WordPress Team, <cite>WordPress Developer Blog</cite>
+            </figcaption>
+          </figure>
+          <p>
+            For <strong> deeper learning </strong>, explore the HTML and
+            accessibility guides on
+            <a
+              href="https://developer.mozilla.org/en-US/"
+              target="_blank"
+              rel="noopener"
+              >MDN web docs</a
+            >, including the documentation for semantic elements, media
+            attributes, links, and Core Web Vitals concepts.
+          </p>
+          <p>
+            Reliable hosting is important when applying these optimization tips.
+            I recommend the
+            <a
+              href="https://example.com/plans/"
+              target="_blank"
+              rel="noopener sponsored"
+              >Hostinger</a
+            >
+            based on my recent WordPress projects. I may earn an affiliate
+            commission if you sign up, but your learning experience remains the
+            priority. Compare uptime, support, server location, and renewal
+            pricing before choosing.
+          </p>
+        </section>
+        <section class="youtube-video-guide">
+          <h2>Watch the Video Guide</h2>
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/nfRwTs8oSIw?si=gHqjw7L0zxs7VOWd"
+            title="How To Speed Up WordPress WITHOUT Plugins"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </section>
+        <section class="user-commnets">
+          <h2>Comments (1)</h2>
+          <article>
+            <head>
+              <h3>Siddhraj Vaghela</h3>
+            </head>
+            <p>
+              This practical approach makes it much easier to improve WordPress
+              performance without relying on too many plugins. The advice about
+              focusing on essential resources and measured changes is especially
+              useful. I have also shared more details in
+              <a
+                href="https://example.com/blogs/wp-speed-guide"
+                target="_blank"
+                rel="noopener nofollow ugc"
+                >my own WordPress speed guide</a
+              >, so readers can explore the steps further.
+            </p>
+            <footer>
+              <a href="/reply-form/">Reply</a>
+            </footer>
+          </article>
+        </section>
+        <footer>
+          <p>
+            <strong>Tags:</strong>
+            <a href="htpps://example.com/wordpress/">WordPress</a>,
+            <a href="https://example.com/HTML5/">HTML5</a>
+          </p>
+        </footer>
+      </article>
     </main>
+    <footer>
+      <p><small>&copy; WP Blog Article 2026: All Rights Reserved</small></p>
+    </footer>
   </body>
 </html>
