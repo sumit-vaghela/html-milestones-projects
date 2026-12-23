@@ -6,7 +6,7 @@
     <title>Client Inquiry &amp; Project Booking Form</title>
     <meta
       name="description"
-      content="Submit a client inquiry or book a project, with details about your goals, budget, timeline, and preferred services."
+      content="Submit a WordPress project inquiry with your contact details, project type, hosting status, project brief, and business goals."
     />
     <link rel="canonical" href="https://wpsumit.in/contact/" />
   </head>
@@ -17,7 +17,12 @@
     <header>
       <p><a href="/">WP Sumit</a></p>
       <div class="navigation-menu-wrapper">
-        <button type="button" aria-label="Nav Menu" aria-expanded="false">
+        <button
+          type="button"
+          aria-label="Toggle Navigation-Menu"
+          aria-controls="main-navigation"
+          aria-expanded="false"
+        >
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="24"
@@ -28,13 +33,14 @@
             stroke-width="2"
             class="lucide lucide-menu preview-icon"
             aria-hidden="true"
+            focusable="false"
           >
             <path d="M4 5h16" />
             <path d="M4 12h16" />
             <path d="M4 19h16" />
           </svg>
         </button>
-        <nav aria-label="Primary">
+        <nav id="main-navigation" aria-label="Primary">
           <ul>
             <li><a href="/">Home</a></li>
             <li><a href="/about/">About</a></li>
@@ -47,12 +53,14 @@
     <main id="main-content" tabindex="-1">
       <h1>Book a WordPress Project</h1>
       <p>
-        Tell us about your project, goals, and timeline, and let’s build
-        something great together.
+        Share your basic details and project requirements in just 2 minutes.
+        Using your information, we will suggest the right WordPress solution
+        based on your goals—no pressure, 100% transparent.
       </p>
       <section class="main-form">
+        <h2>Project Inquiry Form</h2>
         <form
-          action="/submit-audit/"
+          action="/submit-form/"
           method="post"
           enctype="multipart/form-data"
         >
@@ -98,6 +106,7 @@
                 name="website_url"
                 id="web-url"
                 placeholder="https://example.com/"
+                autocomplete="url"
               />
             </p>
             <p>
@@ -143,14 +152,16 @@
             </p>
           </fieldset>
           <fieldset>
-            <legend>Standalone Fields</legend>
+            <legend>Additional Project Details</legend>
             <p>
-              <label for="hosting-status">Current Hosting Status:</label>
+              <label for="hosting-status"
+                >Which Is Your Current Hosting Status</label
+              >
               <select name="hosting_status" id="hosting-status">
                 <option value="">Select an option</option>
                 <option value="hostinger">Hostinger</option>
-                <option value="Bluehost">Bluehost</option>
-                <option value="custom-code">Custom-Code</option>
+                <option value="bluehost">Bluehost</option>
+                <option value="customcode">Custom Code</option>
                 <option value="other">Other</option>
               </select>
             </p>
@@ -160,7 +171,7 @@
                 type="file"
                 name="project_brief"
                 id="project-brief"
-                accept=".avif,.webp,.jpg,.png,.pdf"
+                accept=".avif,.webp,.jpeg,.jpg,.png,.doc,.docx,.pdf"
               />
             </p>
             <p>
@@ -182,7 +193,7 @@
           <p>
             <input
               type="checkbox"
-              name="agree-request"
+              name="agree_request"
               id="agree"
               value="agree-request"
               required
@@ -196,7 +207,7 @@
       </section>
     </main>
     <footer>
-      <p><small>&copy; WP Sumit form 2026: All Rights Reserved</small></p>
+      <p><small>&copy; 2026 WP Sumit. All Rights Reserved</small></p>
     </footer>
   </body>
 </html>
