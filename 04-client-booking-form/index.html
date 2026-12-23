@@ -10,5 +10,193 @@
     />
     <link rel="canonical" href="https://wpsumit.in/contact/" />
   </head>
-  <body></body>
+  <body>
+    <a href="#main-content" class="skip-link screen-reader-text"
+      >Skip to content</a
+    >
+    <header>
+      <p><a href="/">WP Sumit</a></p>
+      <div class="navigation-menu-wrapper">
+        <button type="button" aria-label="Nav Menu" aria-expanded="false">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="lucide lucide-menu preview-icon"
+            aria-hidden="true"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/contact/" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <h1>Book a WordPress Project</h1>
+      <p>
+        Tell us about your project, goals, and timeline, and let’s build
+        something great together.
+      </p>
+      <section class="main-form">
+        <form
+          action="/submit-audit/"
+          method="post"
+          enctype="multipart/form-data"
+        >
+          <fieldset>
+            <legend>Your Contact Details</legend>
+            <p>
+              <label for="full-name">Full Name:</label>
+              <input
+                type="text"
+                name="full_name"
+                id="full-name"
+                minlength="2"
+                maxlength="80"
+                autocomplete="name"
+                required
+              />
+            </p>
+            <p>
+              <label for="mobile-no">Mobile No:</label>
+              <input
+                type="tel"
+                name="mobile_number"
+                id="mobile-no"
+                autocomplete="tel"
+                required
+              />
+            </p>
+            <p>
+              <label for="client-email">Email:</label>
+              <input
+                type="email"
+                name="client_email"
+                id="client-email"
+                placeholder="hello@example.com"
+                autocomplete="email"
+                required
+              />
+            </p>
+            <p>
+              <label for="web-url">Website URL:</label>
+              <input
+                type="url"
+                name="website_url"
+                id="web-url"
+                placeholder="https://example.com/"
+              />
+            </p>
+            <p>
+              <label for="pin-code">Postal Code:</label>
+              <input
+                type="text"
+                name="postal_code"
+                id="pin-code"
+                autocomplete="postal-code"
+                inputmode="numeric"
+              />
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Project Type (Choose One)</legend>
+            <p>
+              <input
+                type="radio"
+                id="wp-website"
+                name="project_type"
+                value="wordpress-website"
+                required
+              />
+              <label for="wp-website">Custom WordPress Website</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                id="speed-grow"
+                name="project_type"
+                value="speed-optimization"
+              />
+              <label for="speed-grow">Speed Optimization</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                id="maintain-web"
+                name="project_type"
+                value="monthly-maintenance"
+              />
+              <label for="maintain-web">Monthly Maintenance</label>
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Standalone Fields</legend>
+            <p>
+              <label for="hosting-status">Current Hosting Status:</label>
+              <select name="hosting_status" id="hosting-status">
+                <option value="">Select an option</option>
+                <option value="hostinger">Hostinger</option>
+                <option value="Bluehost">Bluehost</option>
+                <option value="custom-code">Custom-Code</option>
+                <option value="other">Other</option>
+              </select>
+            </p>
+            <p>
+              <label for="project-brief">Upload Project Brief:</label>
+              <input
+                type="file"
+                name="project_brief"
+                id="project-brief"
+                accept=".avif,.webp,.jpg,.png,.pdf"
+              />
+            </p>
+            <p>
+              <label for="message">Write about your business and goal:</label>
+              <textarea
+                name="message"
+                id="message"
+                aria-describedby="hint"
+                rows="4"
+              ></textarea>
+            </p>
+            <p id="hint">
+              <small
+                >Briefly describe your business, goals, challenges, and desired
+                results.</small
+              >
+            </p>
+          </fieldset>
+          <p>
+            <input
+              type="checkbox"
+              name="agree-request"
+              id="agree"
+              value="agree-request"
+              required
+            />
+            <label for="agree"
+              >I agree to be contacted about this inquiry</label
+            >
+          </p>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p><small>&copy; WP Sumit form 2026: All Rights Reserved</small></p>
+    </footer>
+  </body>
 </html>
