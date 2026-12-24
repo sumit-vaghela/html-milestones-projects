@@ -4,12 +4,12 @@ Small business web pages built from scratch with modern HTML5, focused on semant
 
 ## Projects
 
-| File                          | Project                            | Focus                                                                      | Status      |
-| :---------------------------- | :--------------------------------- | :------------------------------------------------------------------------- | :---------- |
-| `01-freelancer-bio.html`      | Freelancer Personal Bio & Services | Document head, landmarks, headings, links, hero image, inline SVG          | In progress |
-| `02-wp-blog-article.html`     | WordPress-Style Blog Article       | Breadcrumbs, editorial tags, figures, captions, embeds, SEO links          | Planned     |
-| `03-agency-pricing.html`      | Agency Pricing & Technical Specs   | Accessible tables, nested lists, description lists, `<details>`, `popover` | Planned     |
-| `04-client-booking-form.html` | Accessible Client Booking Form     | Forms, native validation, `enctype`/`accept`, ARIA states, focus           | Planned     |
+| File                          | Project                            | Focus                                                                                  | Status                  |
+| :---------------------------- | :--------------------------------- | :------------------------------------------------------------------------------------- | :---------------------- |
+| `01-freelancer-bio.html`      | Freelancer Personal Bio & Services | Document head, landmarks, headings, links, hero image, inline SVG                      | Completed               |
+| `02-wp-blog-article.html`     | WordPress-Style Blog Article       | Breadcrumbs, editorial tags, figures, captions, embeds, SEO links                      | Completed               |
+| `03-agency-pricing.html`      | Agency Pricing & Technical Specs   | Accessible tables, nested lists, description lists, `<details>`, `popover`, `<dialog>` | Completed (demo markup) |
+| `04-client-booking-form.html` | Accessible Client Booking Form     | Forms, native validation, `enctype`/`accept`, ARIA states, focus                       | Completed               |
 
 ## Core Focus
 
@@ -18,20 +18,25 @@ Small business web pages built from scratch with modern HTML5, focused on semant
 - **Media & Speed Basics:** Explicit image dimensions (`width` and `height`), `fetchpriority="high"` for hero images, and lazy loading below the fold.
 - **Clean Markup:** Valid HTML aligned with the WHATWG HTML Living Standard.
 
+## Learning Summary & Next Step
+
+- **HTML5 Theory Check:** Scored **9/10** (revision area: `tabindex="-1"` programmatic focus vs tab order).
+- **Next Repository:** Applying modern CSS3 styling and responsive layouts in `css3-practice-lab`.
+
 ## Quality Checks
 
-Before marking any project complete, each file goes through these checks:
+Target checks for each project file before final sign-off:
 
 - W3C Markup Validator (`0 errors / 0 warnings` target)
 - Mouse-free keyboard test (`Tab`, `Shift+Tab`, `Enter`, `Space`, `Escape`)
 - Chrome DevTools Accessibility Tree inspection
-- VS Code formatting and lint checks (Prettier and HTMLHint)
+- VS Code formatting and lint checks (Prettier, HTMLHint, Code Spell Checker)
 
 ## How to Run Locally
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/sumit-vaghela/html5-milestones.git](https://github.com/sumit-vaghela/html5-milestones.git)
+   git clone https://github.com/sumit-vaghela/html5-milestones.git
    ```
 2. Open the folder in VS Code:
    ```bash
